@@ -1,0 +1,1056 @@
+1
+0:00:00 --> 0:00:00,019
+(Video opens with a high-energy, tech-themed intro
+
+2
+0:00:00,019 --> 0:00:00,038
+sequence. Glitchy, 8-bit music with modern beats.
+
+3
+0:00:00,038 --> 0:00:00,057
+The title "THE GLITCH FACTORY" flashes on
+
+4
+0:00:00,057 --> 0:00:00,076
+screen with digital artifacts. We zoom into
+
+5
+0:00:00,076 --> 0:00:00,095
+a circular logo that looks like a
+
+6
+0:00:00,095 --> 0:00:00,114
+brain chip.) [SCENE: The Glitch Factory studio.
+
+7
+0:00:00,114 --> 0:00:00,133
+It's sleek and white with neon blue
+
+8
+0:00:00,133 --> 0:00:00,152
+accents. BINARY BOB is standing in front
+
+9
+0:00:00,152 --> 0:00:00,171
+of a large transparent screen that displays
+
+10
+0:00:00,171 --> 0:00:00,190
+data visualizations. He’s wearing a hoodie with
+
+11
+0:00:00,190 --> 0:00:00,209
+a binary code pattern. He smiles directly
+
+12
+0:00:00,209 --> 0:00:00,228
+at the camera.] BINARY BOB: Hello, World!
+
+13
+0:00:00,228 --> 0:00:00,247
+And welcome back to The Glitch Factory,
+
+14
+0:00:00,247 --> 0:00:00,266
+the only show that treats your bad
+
+15
+0:00:00,266 --> 0:00:00,285
+habits like the silly little software bugs
+
+16
+0:00:00,285 --> 0:00:00,304
+they are! I’m your host, Binary Bob,
+
+17
+0:00:00,304 --> 0:00:00,323
+Head Debugger of human behavior. [The animated
+
+18
+0:00:00,323 --> 0:00:00,342
+character, GLITCH, pops onto the transparent screen
+
+19
+0:00:00,342 --> 0:00:00,361
+behind Bob. It’s a blue, blobby thing
+
+20
+0:00:00,361 --> 0:00:00,380
+with big eyes. It makes a “bloop”
+
+21
+0:00:00,380 --> 0:00:00,399
+sound and starts miming sleeping and then
+
+22
+0:00:00,399 --> 0:00:00,418
+frantically hitting a button.] BINARY BOB: And
+
+23
+0:00:00,418 --> 0:00:00,437
+that right there, my friends, is today’s
+
+24
+0:00:00,437 --> 0:00:00,456
+glitch. We’ve all encountered it. It’s one
+
+25
+0:00:00,456 --> 0:00:00,475
+of the most common, most deceptive errors
+
+26
+0:00:00,475 --> 0:00:00,494
+in the human operating system. It feels
+
+27
+0:00:00,494 --> 0:00:00,513
+so harmless. So comforting. But it’s a
+
+28
+0:00:00,513 --> 0:00:00,532
+trap! Today, we are declaring war on...
+
+29
+0:00:00,532 --> 0:00:00,551
+The Snooze Button. [Graphic text slams onto
+
+30
+0:00:00,551 --> 0:00:00,570
+the screen: #GLITCH: SNOOZE_BUTTON.EXE] BINARY BOB: That
+
+31
+0:00:00,570 --> 0:00:00,589
+delightful little button that promises you “just
+
+32
+0:00:00,589 --> 0:00:00,608
+five more minutes” of peaceful bliss but
+
+33
+0:00:00,608 --> 0:00:00,627
+actually sells you a nine-minute subscription to
+
+34
+0:00:00,627 --> 0:00:00,646
+confusion, grogginess, and the panic of being
+
+35
+0:00:00,646 --> 0:00:00,665
+late. It’s a liar in plastic and
+
+36
+0:00:00,665 --> 0:00:00,684
+silicon! And today, we’re going to patch
+
+37
+0:00:00,684 --> 0:00:00,703
+it. For good. [Quick cut montage of
+
+38
+0:00:00,703 --> 0:00:00,722
+stock footage: people hitting snooze in various
+
+39
+0:00:00,722 --> 0:00:00,741
+states of despair, alarm clocks flying across
+
+40
+0:00:00,741 --> 0:00:00,760
+rooms in slow motion, a cat lookingjudgmentally
+
+41
+0:00:00,760 --> 0:00:00,779
+at a sleeping human.] BINARY BOB: Think
+
+42
+0:00:00,779 --> 0:00:00,798
+about it. What does the snooze button
+
+43
+0:00:00,798 --> 0:00:00,817
+actually give you? It doesn’t give you
+
+44
+0:00:00,817 --> 0:00:00,836
+more sleep. You don’t fall into a
+
+45
+0:00:00,836 --> 0:00:00,855
+deep, restorative sleep in nine minutes. That’s
+
+46
+0:00:00,855 --> 0:00:00,874
+not enough time to even dream about
+
+47
+0:00:00,874 --> 0:00:00,893
+forgetting to wear pants to school. No,
+
+48
+0:00:00,893 --> 0:00:00,912
+what you get is a low-quality, fragmented,
+
+49
+0:00:00,912 --> 0:00:00,931
+garbage-tier simulation of sleep. It’s the nutritional
+
+50
+0:00:00,931 --> 0:00:00,950
+equivalent of eating the wax fruit from
+
+51
+0:00:00,950 --> 0:00:00,969
+the centerpiece. It looks like rest, but
+
+52
+0:00:00,969 --> 0:00:00,988
+it provides zero value. [Animation: GLITCH is
+
+53
+0:00:00,988 --> 0:00:01,007
+now on a tiny bed inside a
+
+54
+0:00:01,007 --> 0:00:01,026
+brain. It hits a button, and “LOW
+
+55
+0:00:01,026 --> 0:00:01,045
+QUALITY ZZZs” float up, looking like sad,
+
+56
+0:00:01,045 --> 0:00:01,064
+pixelated clouds.] BINARY BOB: And the worst
+
+57
+0:00:01,064 --> 0:00:01,083
+part? This glitch creates a cascade of
+
+58
+0:00:01,083 --> 0:00:01,102
+errors in your daily code. It starts
+
+59
+0:00:01,102 --> 0:00:01,121
+your day with a tiny failure. You
+
+60
+0:00:01,121 --> 0:00:01,140
+TOLD yourself you’d get up. You didn’t.
+
+61
+0:00:01,140 --> 0:00:01,159
+So before you’ve even had breakfast, you’ve
+
+62
+0:00:01,159 --> 0:00:01,178
+already let yourself down. That’s a crummy
+
+63
+0:00:01,178 --> 0:00:01,197
+way to boot up for the day!
+
+64
+0:00:01,197 --> 0:00:01,216
+[Graphic: A flow chart appears. "HIT SNOOZE"
+
+65
+0:00:01,216 --> 0:00:01,235
+-> "FEEL GROGGY" -> "RUSH" -> "FORGET
+
+66
+0:00:01,235 --> 0:00:01,254
+LUNCH" -> "BE HANGRY" -> "YELL AT
+
+67
+0:00:01,254 --> 0:00:01,273
+INANIMATE OBJECTS"] BINARY BOB: But why? Why
+
+68
+0:00:01,273 --> 0:00:01,292
+is this glitch so powerful? It’s because
+
+69
+0:00:01,292 --> 0:00:01,311
+it’s not just a habit; it’s a
+
+70
+0:00:01,311 --> 0:00:01,330
+negotiation between two versions of you. There’s
+
+71
+0:00:01,330 --> 0:00:01,349
+Night-Before You—that optimistic hero who sets the
+
+72
+0:00:01,349 --> 0:00:01,368
+alarm for 6:30 AM, visions of morning
+
+73
+0:00:01,368 --> 0:00:01,387
+yoga and green dancing in their head.
+
+74
+0:00:01,387 --> 0:00:01,406
+And then there’s Morning You—a cave troll
+
+75
+0:00:01,406 --> 0:00:01,425
+who has been possessed by the spirit
+
+76
+0:00:01,425 --> 0:00:01,444
+of a sloth and who would argue
+
+77
+0:00:01,444 --> 0:00:01,463
+that 6:30 AM is a theoretical concept,
+
+78
+0:00:01,463 --> 0:00:01,482
+not a real time. [Animation: A heroic,
+
+79
+0:00:01,482 --> 0:00:01,501
+cape-wearing version of Bob (Night-Bob) sets an
+
+80
+0:00:01,501 --> 0:00:01,520
+alarm. Then, a grumpy, blanket-wrapped troll version
+
+81
+0:00:01,520 --> 0:00:01,539
+(Morning-Troll-Bob) smashes the snooze button. GLITCH cheers.]
+
+82
+0:00:01,539 --> 0:00:01,558
+BINARY BOB: The Snooze Button is the
+
+83
+0:00:01,558 --> 0:00:01,577
+cave troll’s weapon of choice. It’s the
+
+84
+0:00:01,577 --> 0:00:01,596
+easy way out. Our brains are wired
+
+85
+0:00:01,596 --> 0:00:01,615
+to seek pleasure and avoid pain. And
+
+86
+0:00:01,615 --> 0:00:01,634
+Morning You has decided that getting out
+
+87
+0:00:01,634 --> 0:00:01,653
+of a warm bed is the psychological
+
+88
+0:00:01,653 --> 0:00:01,672
+equivalent of running a marathon over legos.
+
+89
+0:00:01,672 --> 0:00:01,691
+So we hit snooze. We choose the
+
+90
+0:00:01,691 --> 0:00:01,710
+tiny, immediate pleasure of nine more minutes
+
+91
+0:00:01,710 --> 0:00:01,729
+over the massive, long-term pleasure of having
+
+92
+0:00:01,729 --> 0:00:01,748
+a calm, successful, unhurried day. [Graphic: A
+
+93
+0:00:01,748 --> 0:00:01,767
+simple cartoon scale. On one side, a
+
+94
+0:00:01,767 --> 0:00:01,786
+warm bed icon (heavily weighted). On the
+
+95
+0:00:01,786 --> 0:00:01,805
+other, a “Successful Day” trophy (tiny and
+
+96
+0:00:01,805 --> 0:00:01,824
+light).] BINARY BOB: It’s a classic glitch
+
+97
+0:00:01,824 --> 0:00:01,843
+in our decision-making software. So how do
+
+98
+0:00:01,843 --> 0:00:01,862
+we debug it? We don’t try to
+
+99
+0:00:01,862 --> 0:00:01,881
+argue with the cave troll. You can’t
+
+100
+0:00:01,881 --> 0:00:01,900
+reason with a troll. Instead, we use
+
+101
+0:00:01,900 --> 0:00:01,919
+clever coding to work around it. We
+
+102
+0:00:01,919 --> 0:00:01,938
+install a new protocol. And it starts
+
+103
+0:00:01,938 --> 0:00:01,957
+the night before. [SCENE: Bob walks over
+
+104
+0:00:01,957 --> 0:00:01,976
+to a “Debugging Toolbox” panel on the
+
+105
+0:00:01,976 --> 0:00:01,995
+wall. He pulls out a virtual tool
+
+106
+0:00:01,995 --> 0:00:02,014
+labeled “THE PRE-COMMITMENT PROTOCOL.”] BINARY BOB: Tool
+
+107
+0:00:02,014 --> 0:00:02,033
+number one: The Pre-Commitment Protocol. This is
+
+108
+0:00:02,033 --> 0:00:02,052
+about making decisions when you’re still Night-Bob,
+
+109
+0:00:02,052 --> 0:00:02,071
+the rational hero. You set up your
+
+110
+0:00:02,071 --> 0:00:02,090
+environment so that Morning-Troll-Bob doesn’t have a
+
+111
+0:00:02,090 --> 0:00:02,109
+choice. The most powerful version of this?
+
+112
+0:00:02,109 --> 0:00:02,128
+Get the alarm clock away from the
+
+113
+0:00:02,128 --> 0:00:02,147
+bed. [Visual: A phone alarm going off
+
+114
+0:00:02,147 --> 0:00:02,166
+on a nightstand. A hand lazily swipes
+
+115
+0:00:02,166 --> 0:00:02,185
+to snooze. Then, the same phone alarm
+
+116
+0:00:02,185 --> 0:00:02,204
+going off on a desk ACROSS THE
+
+117
+0:00:02,204 --> 0:00:02,223
+ROOM. The person has to physically get
+
+118
+0:00:02,223 --> 0:00:02,242
+out of bed, walk across the room,
+
+119
+0:00:02,242 --> 0:00:02,261
+and by then, they’re already up!] BINARY
+
+120
+0:00:02,261 --> 0:00:02,280
+BOB: It’s genius in its simplicity. You
+
+121
+0:00:02,280 --> 0:00:02,299
+are leveraging the troll’s laziness against itself.
+
+122
+0:00:02,299 --> 0:00:02,318
+The troll is too lazy to get
+
+123
+0:00:02,318 --> 0:00:02,337
+out of bed to hit snooze. By
+
+124
+0:00:02,337 --> 0:00:02,356
+the time you’ve walked to the alarm,
+
+125
+0:00:02,356 --> 0:00:02,375
+you’re already vertical. Blood is flowing. The
+
+126
+0:00:02,375 --> 0:00:02,394
+spell is broken. You’ve outsmarted your own
+
+127
+0:00:02,394 --> 0:00:02,413
+brain! It’s a flawless victory. [Animation: GLITCH
+
+128
+0:00:02,413 --> 0:00:02,432
+looks confused and frustrated as the person
+
+129
+0:00:02,432 --> 0:00:02,451
+gets up. It throws a tiny tantrum.]
+
+130
+0:00:02,451 --> 0:00:02,470
+BINARY BOB: But maybe you use your
+
+131
+0:00:02,470 --> 0:00:02,489
+phone as an alarm. And your phone
+
+132
+0:00:02,489 --> 0:00:02,508
+is also your everything-machine. This is a
+
+133
+0:00:02,508 --> 0:00:02,527
+problem because the troll can still reach
+
+134
+0:00:02,527 --> 0:00:02,546
+it. So, we use tool number two:
+
+135
+0:00:02,546 --> 0:00:02,565
+Digital Curfew. [Screen-recording style video: A hand
+
+136
+0:00:02,565 --> 0:00:02,584
+goes into iPhone settings -> Screen Time
+
+137
+0:00:02,584 --> 0:00:02,603
+-> Downtime -> Schedules it for, say,
+
+138
+0:00:02,603 --> 0:00:02,622
+10 PM to 6 AM. All app
+
+139
+0:00:02,622 --> 0:00:02,641
+icons grey out.] BINARY BOB: Set up
+
+140
+0:00:02,641 --> 0:00:02,660
+Downtime or a Do Not Disturb schedule.
+
+141
+0:00:02,660 --> 0:00:02,679
+This means when your alarm goes off,
+
+142
+0:00:02,679 --> 0:00:02,698
+your phone is just an alarm clock.
+
+143
+0:00:02,698 --> 0:00:02,717
+The troll can’t open Instagram “just to
+
+144
+0:00:02,717 --> 0:00:02,736
+check” and then fall down a rabbit
+
+145
+0:00:02,736 --> 0:00:02,755
+hole of memes for 45 minutes. The
+
+146
+0:00:02,755 --> 0:00:02,774
+path of least resistance becomes… actually getting
+
+147
+0:00:02,774 --> 0:00:02,793
+up. BINARY BOB: Now, let’s talk about
+
+148
+0:00:02,793 --> 0:00:02,812
+the moment of truth. The alarm blares.
+
+149
+0:00:02,812 --> 0:00:02,831
+Your eyes snap open. For a split
+
+150
+0:00:02,831 --> 0:00:02,850
+second, you exist in a void between
+
+151
+0:00:02,850 --> 0:00:02,869
+the dream world and the real one.
+
+152
+0:00:02,869 --> 0:00:02,888
+This is the critical moment. This is
+
+153
+0:00:02,888 --> 0:00:02,907
+where the glitch attacks. Your brain will
+
+154
+0:00:02,907 --> 0:00:02,926
+instantly offer you a million reasons to
+
+155
+0:00:02,926 --> 0:00:02,945
+go back to sleep. “You’re still tired.”
+
+156
+0:00:02,945 --> 0:00:02,964
+“It’s cold.” “The world can wait.” [Animation:
+
+157
+0:00:02,964 --> 0:00:02,983
+A cartoon brain with a thought bubble
+
+158
+0:00:02,983 --> 0:00:03,002
+filled with comically bad excuses: “I’ll get
+
+159
+0:00:03,002 --> 0:00:03,021
+up after I solve world hunger… in
+
+160
+0:00:03,021 --> 0:00:03,040
+my dreams.” “My bed and I are
+
+161
+0:00:03,040 --> 0:00:03,059
+legally married now.”] BINARY BOB: To counter
+
+162
+0:00:03,059 --> 0:00:03,078
+this, we use our most powerful tool.
+
+163
+0:00:03,078 --> 0:00:03,097
+Tool number three: The 5-Second Rule. Popularized
+
+164
+0:00:03,097 --> 0:00:03,116
+by Mel Robbins, and it’s basically a
+
+165
+0:00:03,116 --> 0:00:03,135
+mental launch code. The rule is simple.
+
+166
+0:00:03,135 --> 0:00:03,154
+The moment you have an instinct to
+
+167
+0:00:03,154 --> 0:00:03,173
+act on a goal—like getting up—you physically
+
+168
+0:00:03,173 --> 0:00:03,192
+move within 5 seconds, or your brain
+
+169
+0:00:03,192 --> 0:00:03,211
+will kill the idea. [Graphic: A big,
+
+170
+0:00:03,211 --> 0:00:03,230
+bold countdown: 5… 4… 3… 2… 1…
+
+171
+0:00:03,230 --> 0:00:03,249
+LAUNCH!] BINARY BOB: You don’t think. You
+
+172
+0:00:03,249 --> 0:00:03,268
+don’t negotiate with the troll. You just
+
+173
+0:00:03,268 --> 0:00:03,287
+become a NASA mission controller. 5… 4…
+
+174
+0:00:03,287 --> 0:00:03,306
+3… 2… 1… and you THROW the
+
+175
+0:00:03,306 --> 0:00:03,325
+covers off. You swing your legs over
+
+176
+0:00:03,325 --> 0:00:03,344
+the side of the bed. You are
+
+177
+0:00:03,344 --> 0:00:03,363
+now, technically, up. You have achieved the
+
+178
+0:00:03,363 --> 0:00:03,382
+primary objective. Congratulations! You have just won
+
+179
+0:00:03,382 --> 0:00:03,401
+the hardest battle of your day. [Animation:
+
+180
+0:00:03,401 --> 0:00:03,420
+GLITCH gets launched out of the brain-bed
+
+181
+0:00:03,420 --> 0:00:03,439
+by a rocket and disappears with a
+
+182
+0:00:03,439 --> 0:00:03,458
+sad “bloop” sound.] BINARY BOB: But we’re
+
+183
+0:00:03,458 --> 0:00:03,477
+not just about stopping bad habits; we’re
+
+184
+0:00:03,477 --> 0:00:03,496
+about building great ones. So we need
+
+185
+0:00:03,496 --> 0:00:03,515
+to make getting up actually rewarding. We
+
+186
+0:00:03,515 --> 0:00:03,534
+need to give Morning-Troll-Bob a reason to
+
+187
+0:00:03,534 --> 0:00:03,553
+want to participate. This is called Temptation
+
+188
+0:00:03,553 --> 0:00:03,572
+Bundling. [SCENE: Bob walks to a mini-fridge
+
+189
+0:00:03,572 --> 0:00:03,591
+in the studio and pulls out a
+
+190
+0:00:03,591 --> 0:00:03,610
+fancy coffee creamer or a smoothie.] BINARY
+
+191
+0:00:03,610 --> 0:00:03,629
+BOB: You bundle something you should do
+
+192
+0:00:03,629 --> 0:00:03,648
+(get up early) with something you want
+
+193
+0:00:03,648 --> 0:00:03,667
+to do. Do you love a particular
+
+194
+0:00:03,667 --> 0:00:03,686
+podcast? Only let yourself listen to it
+
+195
+0:00:03,686 --> 0:00:03,705
+while you’re getting ready in the morning.
+
+196
+0:00:03,705 --> 0:00:03,724
+Are you a coffee fanatic? Prep a
+
+197
+0:00:03,724 --> 0:00:03,743
+fantastic cup the night before so it’s
+
+198
+0:00:03,743 --> 0:00:03,762
+your first reward. Your mission is to
+
+199
+0:00:03,762 --> 0:00:03,781
+find what your troll desires and use
+
+200
+0:00:03,781 --> 0:00:03,800
+it as a carrot. [Visual: A person
+
+201
+0:00:03,800 --> 0:00:03,819
+putting on headphones and smiling as they
+
+202
+0:00:03,819 --> 0:00:03,838
+listen to a funny podcast while making
+
+203
+0:00:03,838 --> 0:00:03,857
+their bed.] BINARY BOB: And finally, the
+
+204
+0:00:03,857 --> 0:00:03,876
+most important tool in our arsenal. Tool
+
+205
+0:00:03,876 --> 0:00:03,895
+number four: The Victory Lap. You have
+
+206
+0:00:03,895 --> 0:00:03,914
+to celebrate the win! You got up!
+
+207
+0:00:03,914 --> 0:00:03,933
+That’s huge! Do a little dance. Give
+
+208
+0:00:03,933 --> 0:00:03,952
+yourself a mental high-five. Tell your dog,
+
+209
+0:00:03,952 --> 0:00:03,971
+“I DID THE THING!” This releases a
+
+210
+0:00:03,971 --> 0:00:03,990
+little hit of dopamine—the feel-good chemical—which tells
+
+211
+0:00:03,990 --> 0:00:04,009
+your brain, “Hey, this ‘getting up’ thing?
+
+212
+0:00:04,009 --> 0:00:04,028
+This was a good idea. Let’s do
+
+213
+0:00:04,028 --> 0:00:04,047
+this again tomorrow.” [Animation: A dopamine molecule
+
+214
+0:00:04,047 --> 0:00:04,066
+does a little dance next to a
+
+215
+0:00:04,066 --> 0:00:04,085
+smiling sun.] BINARY BOB: This is how
+
+216
+0:00:04,085 --> 0:00:04,104
+we re-write the code. We make the
+
+217
+0:00:04,104 --> 0:00:04,123
+new habit not just easy, but rewarding.
+
+218
+0:00:04,123 --> 0:00:04,142
+We move from fighting ourselves to coaching
+
+219
+0:00:04,142 --> 0:00:04,161
+ourselves. [SCENE: Bob is back at the
+
+220
+0:00:04,161 --> 0:00:04,180
+main screen. The graphic behind him shows
+
+221
+0:00:04,180 --> 0:00:04,199
+a patched version of the SNOOZE_BUTTON.EXE glitch,
+
+222
+0:00:04,199 --> 0:00:04,218
+now with a big green "FIXED" stamp
+
+223
+0:00:04,218 --> 0:00:04,237
+on it.] BINARY BOB: So, let’s recap
+
+224
+0:00:04,237 --> 0:00:04,256
+the patch notes for defeating the Snooze
+
+225
+0:00:04,256 --> 0:00:04,275
+Button Glitch: Pre-Commitment: Get your alarm across
+
+226
+0:00:04,275 --> 0:00:04,294
+the room. Digital Curfew: Lock down your
+
+227
+0:00:04,294 --> 0:00:04,313
+phone at night. The 5-Second Rule: 5-4-3-2-1…
+
+228
+0:00:04,313 --> 0:00:04,332
+MOVE. Don’t think. Temptation Bundling: Reward your
+
+229
+0:00:04,332 --> 0:00:04,351
+morning self with something awesome. The Victory
+
+230
+0:00:04,351 --> 0:00:04,370
+Lap: Celebrate your win! BINARY BOB: You
+
+231
+0:00:04,370 --> 0:00:04,389
+are not lazy. You are not undisciplined.
+
+232
+0:00:04,389 --> 0:00:04,408
+You are just running on an old
+
+233
+0:00:04,408 --> 0:00:04,427
+version of your morning software that has
+
+234
+0:00:04,427 --> 0:00:04,446
+a pesky glitch. And now, you have
+
+235
+0:00:04,446 --> 0:00:04,465
+the update. [GLITCH reappears on the screen,
+
+236
+0:00:04,465 --> 0:00:04,484
+but now it’s wearing a little hard
+
+237
+0:00:04,484 --> 0:00:04,503
+hat and carrying a toolbox, ready to
+
+238
+0:00:04,503 --> 0:00:04,522
+help instead of hinder.] BINARY BOB: Your
+
+239
+0:00:04,522 --> 0:00:04,541
+mission, should you choose to accept it,
+
+240
+0:00:04,541 --> 0:00:04,560
+is to try just ONE of these
+
+241
+0:00:04,560 --> 0:00:04,579
+tools tonight. Prep your environment. Be your
+
+242
+0:00:04,579 --> 0:00:04,598
+own hero. Debug your morning. BINARY BOB:
+
+243
+0:00:04,598 --> 0:00:04,617
+Let me know in the comments which
+
+244
+0:00:04,617 --> 0:00:04,636
+glitch you’re going to patch first! Is
+
+245
+0:00:04,636 --> 0:00:04,655
+it the snooze button? Procrastination on homework?
+
+246
+0:00:04,655 --> 0:00:04,674
+doomscrolling? Tell me! because guess what? That’s
+
+247
+0:00:04,674 --> 0:00:04,693
+what we’re debugging next week on The
+
+248
+0:00:04,693 --> 0:00:04,712
+Glitch Factory. [Upbeat outro music begins to
+
+249
+0:00:04,712 --> 0:00:04,731
+fade in.] BINARY BOB: If you found
+
+250
+0:00:04,731 --> 0:00:04,750
+this even 1% helpful, do me a
+
+251
+0:00:04,750 --> 0:00:04,769
+huge favor and hit that subscribe button
+
+252
+0:00:04,769 --> 0:00:04,788
+and ring the bell. It helps our
+
+253
+0:00:04,788 --> 0:00:04,807
+little channel beat the algorithm glitch and
+
+254
+0:00:04,807 --> 0:00:04,826
+helps me keep making these videos for
+
+255
+0:00:04,826 --> 0:00:04,845
+you. BINARY BOB: Remember, every expert was
+
+256
+0:00:04,845 --> 0:00:04,864
+once a beginner who decided to hit
+
+257
+0:00:04,864 --> 0:00:04,883
+"run" on a new program. Keep coding,
+
+258
+0:00:04,883 --> 0:00:04,902
+my friends. I’ll see you in the
+
+259
+0:00:04,902 --> 0:00:04,921
+next one. [Final shot: Bob gives a
+
+260
+0:00:04,921 --> 0:00:04,940
+confident smile and a nod. The Glitch
+
+261
+0:00:04,940 --> 0:00:04,959
+Factory logo slams onto the screen with
+
+262
+0:00:04,959 --> 0:00:04,978
+a cool digital sound effect. End screen
+
+263
+0:00:04,978 --> 0:00:04,997
+with links to subscribe and watch another
+
+264
+0:00:04,997 --> 0:00:05,016
+video.]
+

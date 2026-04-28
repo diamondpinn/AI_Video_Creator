@@ -1,0 +1,2 @@
+file 'C:/Users/Admin/Desktop/AI_Video_Creator/ProfessionalVideos/Prod_0428_1448/assets/seg_000.mp4'
+file 'C:/Users/Admin/Desktop/AI_Video_Creator/ProfessionalVideos/Prod_0428_1448/assets/seg_001.mp4'
